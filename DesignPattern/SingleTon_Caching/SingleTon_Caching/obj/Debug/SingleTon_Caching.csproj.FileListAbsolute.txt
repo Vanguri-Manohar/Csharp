@@ -1,0 +1,7 @@
+C:\Users\saisatyam\Desktop\Csharp\DesignPattern\SingleTon_Caching\SingleTon_Caching\bin\Debug\SingleTon_Caching.exe.config
+C:\Users\saisatyam\Desktop\Csharp\DesignPattern\SingleTon_Caching\SingleTon_Caching\bin\Debug\SingleTon_Caching.exe
+C:\Users\saisatyam\Desktop\Csharp\DesignPattern\SingleTon_Caching\SingleTon_Caching\bin\Debug\SingleTon_Caching.pdb
+C:\Users\saisatyam\Desktop\Csharp\DesignPattern\SingleTon_Caching\SingleTon_Caching\obj\Debug\SingleTon_Caching.csproj.AssemblyReference.cache
+C:\Users\saisatyam\Desktop\Csharp\DesignPattern\SingleTon_Caching\SingleTon_Caching\obj\Debug\SingleTon_Caching.csproj.CoreCompileInputs.cache
+C:\Users\saisatyam\Desktop\Csharp\DesignPattern\SingleTon_Caching\SingleTon_Caching\obj\Debug\SingleTon_Caching.exe
+C:\Users\saisatyam\Desktop\Csharp\DesignPattern\SingleTon_Caching\SingleTon_Caching\obj\Debug\SingleTon_Caching.pdb

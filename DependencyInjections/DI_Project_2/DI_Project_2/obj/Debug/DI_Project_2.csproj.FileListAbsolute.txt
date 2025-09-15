@@ -1,0 +1,7 @@
+C:\Users\saisatyam\Desktop\Csharp\DependencyInjections\DI_Project_2\DI_Project_2\bin\Debug\DI_Project_2.exe.config
+C:\Users\saisatyam\Desktop\Csharp\DependencyInjections\DI_Project_2\DI_Project_2\bin\Debug\DI_Project_2.exe
+C:\Users\saisatyam\Desktop\Csharp\DependencyInjections\DI_Project_2\DI_Project_2\bin\Debug\DI_Project_2.pdb
+C:\Users\saisatyam\Desktop\Csharp\DependencyInjections\DI_Project_2\DI_Project_2\obj\Debug\DI_Project_2.csproj.AssemblyReference.cache
+C:\Users\saisatyam\Desktop\Csharp\DependencyInjections\DI_Project_2\DI_Project_2\obj\Debug\DI_Project_2.csproj.CoreCompileInputs.cache
+C:\Users\saisatyam\Desktop\Csharp\DependencyInjections\DI_Project_2\DI_Project_2\obj\Debug\DI_Project_2.exe
+C:\Users\saisatyam\Desktop\Csharp\DependencyInjections\DI_Project_2\DI_Project_2\obj\Debug\DI_Project_2.pdb

@@ -1,0 +1,114 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Schema Namespace="InfiniteDBModel" Alias="Self" annotation:UseStrongSpatialTypes="false" xmlns:annotation="http://schemas.microsoft.com/ado/2009/02/edm/annotation" xmlns:customannotation="http://schemas.microsoft.com/ado/2013/11/edm/customannotation" xmlns="http://schemas.microsoft.com/ado/2009/11/edm">
+  <ComplexType Name="fn_GetEmp_ByGender_Result">
+    <Property Name="EmpNumber" Type="Int32" />
+    <Property Name="EmployeeName" Type="String" MaxLength="Max" FixedLength="false" Unicode="false" />
+    <Property Name="Gender" Type="String" MaxLength="8" FixedLength="false" Unicode="false" />
+  </ComplexType>
+  <EntityType Name="Department">
+    <Key>
+      <PropertyRef Name="Depid" />
+    </Key>
+    <Property Name="Depid" Type="Int32" Nullable="false" />
+    <Property Name="DepName" Type="String" MaxLength="30" FixedLength="false" Unicode="false" Nullable="false" />
+    <Property Name="DeptBudget" Type="Double" />
+  </EntityType>
+  <EntityType Name="employee">
+    <Key>
+      <PropertyRef Name="empid" />
+    </Key>
+    <Property Name="empid" Type="Int32" Nullable="false" />
+    <Property Name="empname" Type="String" MaxLength="20" FixedLength="false" Unicode="false" />
+    <Property Name="gender" Type="String" MaxLength="7" FixedLength="false" Unicode="false" />
+    <Property Name="deptid" Type="Int32" />
+    <Property Name="salary" Type="Int32" />
+  </EntityType>
+  <EntityType Name="product">
+    <Key>
+      <PropertyRef Name="productId" />
+    </Key>
+    <Property Name="productId" Type="Int32" Nullable="false" />
+    <Property Name="productname" Type="String" MaxLength="40" FixedLength="false" Unicode="false" />
+    <Property Name="price" Type="Int32" />
+    <Property Name="Quantityavailable" Type="Int32" />
+    <NavigationProperty Name="ProductSales" Relationship="Self.fkprodid" FromRole="products" ToRole="ProductSales" />
+  </EntityType>
+  <EntityType Name="ProductSale">
+    <Key>
+      <PropertyRef Name="ProductSalesId" />
+    </Key>
+    <Property Name="ProductSalesId" Type="Int32" Nullable="false" />
+    <Property Name="PrdId" Type="Int32" />
+    <Property Name="QuantitySold" Type="Int32" />
+    <NavigationProperty Name="product" Relationship="Self.fkprodid" FromRole="ProductSales" ToRole="products" />
+  </EntityType>
+  <EntityType Name="empdata">
+    <Key>
+      <PropertyRef Name="Id" />
+    </Key>
+    <Property Name="Id" Type="Int32" Nullable="false" annotation:StoreGeneratedPattern="Identity" />
+    <Property Name="Ename" Type="String" MaxLength="20" FixedLength="false" Unicode="false" />
+    <Property Name="Age" Type="Int32" />
+    <Property Name="City" Type="String" MaxLength="20" FixedLength="false" Unicode="false" />
+  </EntityType>
+  <EntityType Name="Utable1">
+    <Key>
+      <PropertyRef Name="uid" />
+    </Key>
+    <Property Name="uid" Type="Int32" Nullable="false" annotation:StoreGeneratedPattern="Identity" />
+    <Property Name="uname" Type="String" MaxLength="20" FixedLength="false" Unicode="false" />
+    <Property Name="ugrade" Type="String" MaxLength="1" FixedLength="true" Unicode="false" />
+    <Property Name="upercentage" Type="Int32" />
+  </EntityType>
+  <EntityType Name="Utable2">
+    <Key>
+      <PropertyRef Name="uid" />
+    </Key>
+    <Property Name="uid" Type="Int32" Nullable="false" annotation:StoreGeneratedPattern="Identity" />
+    <Property Name="uname" Type="String" MaxLength="20" FixedLength="false" Unicode="false" />
+    <Property Name="ugrade" Type="String" MaxLength="1" FixedLength="true" Unicode="false" />
+    <Property Name="upercentage" Type="Int32" />
+  </EntityType>
+  <Association Name="fkprodid">
+    <End Role="products" Type="Self.product" Multiplicity="0..1" />
+    <End Role="ProductSales" Type="Self.ProductSale" Multiplicity="*" />
+    <ReferentialConstraint>
+      <Principal Role="products">
+        <PropertyRef Name="productId" />
+      </Principal>
+      <Dependent Role="ProductSales">
+        <PropertyRef Name="PrdId" />
+      </Dependent>
+    </ReferentialConstraint>
+  </Association>
+  <EntityContainer Name="InfiniteDBEntities" annotation:LazyLoadingEnabled="true">
+    <EntitySet Name="Departments" EntityType="Self.Department" />
+    <EntitySet Name="employees" EntityType="Self.employee" />
+    <EntitySet Name="products" EntityType="Self.product" />
+    <EntitySet Name="ProductSales" EntityType="Self.ProductSale" />
+    <EntitySet Name="empdatas" EntityType="Self.empdata" />
+    <EntitySet Name="Utable1" EntityType="Self.Utable1" />
+    <EntitySet Name="Utable2" EntityType="Self.Utable2" />
+    <AssociationSet Name="fkprodid" Association="Self.fkprodid">
+      <End Role="products" EntitySet="products" />
+      <End Role="ProductSales" EntitySet="ProductSales" />
+    </AssociationSet>
+    <FunctionImport Name="fn_GetEmp_ByGender" IsComposable="true" ReturnType="Collection(InfiniteDBModel.fn_GetEmp_ByGender_Result)">
+      <Parameter Name="egen" Mode="In" Type="String" />
+    </FunctionImport>
+    <FunctionImport Name="sp_employeedata" />
+    <FunctionImport Name="sp_getavgsal_empcount">
+      <Parameter Name="did" Mode="In" Type="Int32" />
+      <Parameter Name="avgsal" Mode="InOut" Type="Double" />
+    </FunctionImport>
+    <FunctionImport Name="sp_greetings" ReturnType="Collection(String)" />
+    <FunctionImport Name="sp_Product_salesMade">
+      <Parameter Name="prdid" Mode="In" Type="Int32" />
+      <Parameter Name="qtyto_sell" Mode="In" Type="Int32" />
+    </FunctionImport>
+    <FunctionImport Name="sp_Taxclauclator">
+      <Parameter Name="eid" Mode="In" Type="Int32" />
+      <Parameter Name="annualsal" Mode="InOut" Type="Double" />
+    </FunctionImport>
+  </EntityContainer>
+</Schema>

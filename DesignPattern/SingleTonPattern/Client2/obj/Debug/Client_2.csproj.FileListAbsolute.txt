@@ -1,0 +1,11 @@
+C:\Users\saisatyam\Desktop\Csharp\DesignPattern\SingleTonPattern\Client2\bin\Debug\Client2.exe.config
+C:\Users\saisatyam\Desktop\Csharp\DesignPattern\SingleTonPattern\Client2\bin\Debug\Client2.exe
+C:\Users\saisatyam\Desktop\Csharp\DesignPattern\SingleTonPattern\Client2\bin\Debug\Client2.pdb
+C:\Users\saisatyam\Desktop\Csharp\DesignPattern\SingleTonPattern\Client2\bin\Debug\SingleTonPattern.exe
+C:\Users\saisatyam\Desktop\Csharp\DesignPattern\SingleTonPattern\Client2\bin\Debug\SingleTonPattern.pdb
+C:\Users\saisatyam\Desktop\Csharp\DesignPattern\SingleTonPattern\Client2\bin\Debug\SingleTonPattern.exe.config
+C:\Users\saisatyam\Desktop\Csharp\DesignPattern\SingleTonPattern\Client2\obj\Debug\Client_2.csproj.AssemblyReference.cache
+C:\Users\saisatyam\Desktop\Csharp\DesignPattern\SingleTonPattern\Client2\obj\Debug\Client_2.csproj.CoreCompileInputs.cache
+C:\Users\saisatyam\Desktop\Csharp\DesignPattern\SingleTonPattern\Client2\obj\Debug\Client_2.csproj.CopyComplete
+C:\Users\saisatyam\Desktop\Csharp\DesignPattern\SingleTonPattern\Client2\obj\Debug\Client2.exe
+C:\Users\saisatyam\Desktop\Csharp\DesignPattern\SingleTonPattern\Client2\obj\Debug\Client2.pdb

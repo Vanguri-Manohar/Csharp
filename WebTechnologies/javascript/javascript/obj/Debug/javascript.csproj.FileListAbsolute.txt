@@ -1,0 +1,7 @@
+C:\Users\saisatyam\Desktop\Csharp\WebTechnologies\javascript\javascript\bin\Debug\javascript.exe.config
+C:\Users\saisatyam\Desktop\Csharp\WebTechnologies\javascript\javascript\bin\Debug\javascript.exe
+C:\Users\saisatyam\Desktop\Csharp\WebTechnologies\javascript\javascript\bin\Debug\javascript.pdb
+C:\Users\saisatyam\Desktop\Csharp\WebTechnologies\javascript\javascript\obj\Debug\javascript.csproj.AssemblyReference.cache
+C:\Users\saisatyam\Desktop\Csharp\WebTechnologies\javascript\javascript\obj\Debug\javascript.csproj.CoreCompileInputs.cache
+C:\Users\saisatyam\Desktop\Csharp\WebTechnologies\javascript\javascript\obj\Debug\javascript.exe
+C:\Users\saisatyam\Desktop\Csharp\WebTechnologies\javascript\javascript\obj\Debug\javascript.pdb

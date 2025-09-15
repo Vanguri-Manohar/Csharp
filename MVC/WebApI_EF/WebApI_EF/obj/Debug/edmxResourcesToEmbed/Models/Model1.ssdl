@@ -1,0 +1,154 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Schema Namespace="InfiniteDBModel.Store" Provider="System.Data.SqlClient" ProviderManifestToken="2012" Alias="Self" xmlns:store="http://schemas.microsoft.com/ado/2007/12/edm/EntityStoreSchemaGenerator" xmlns:customannotation="http://schemas.microsoft.com/ado/2013/11/edm/customannotation" xmlns="http://schemas.microsoft.com/ado/2009/11/edm/ssdl">
+  <!--Errors Found During Generation:
+warning 6013: The table/view 'InfiniteDB.dbo.AuditLog' does not have a primary key defined and no valid primary key could be inferred. This table/view has been excluded. To use the entity, you will need to review your schema, add the correct keys, and uncomment it.
+        <EntityType Name="AuditLog">
+          <Property Name="msg" Type="nvarchar(max)" />
+          <Property Name="auditdate" Type="date" />
+        </EntityType>-->
+  <!--Errors Found During Generation:
+warning 6013: The table/view 'InfiniteDB.dbo.BonusData' does not have a primary key defined and no valid primary key could be inferred. This table/view has been excluded. To use the entity, you will need to review your schema, add the correct keys, and uncomment it.
+        <EntityType Name="BonusData">
+          <Property Name="Bid" Type="int" />
+          <Property Name="Eid" Type="int" />
+          <Property Name="BonusAmt" Type="int" />
+        </EntityType>-->
+  <EntityType Name="Department">
+    <Key>
+      <PropertyRef Name="Depid" />
+    </Key>
+    <Property Name="Depid" Type="int" Nullable="false" />
+    <Property Name="DepName" Type="varchar" MaxLength="30" Nullable="false" />
+    <Property Name="DeptBudget" Type="float" />
+  </EntityType>
+  <!--Errors Found During Generation:
+warning 6013: The table/view 'InfiniteDB.dbo.dummy' does not have a primary key defined and no valid primary key could be inferred. This table/view has been excluded. To use the entity, you will need to review your schema, add the correct keys, and uncomment it.
+        <EntityType Name="dummy">
+          <Property Name="did" Type="int" />
+          <Property Name="dprice" Type="int" />
+          <Property Name="dqty" Type="int" />
+          <Property Name="dtotal" Type="int" StoreGeneratedPattern="Computed" />
+        </EntityType>-->
+  <!--Errors Found During Generation:
+warning 6002: The table/view 'InfiniteDB.dbo.empdata' does not have a primary key defined. The key has been inferred and the definition was created as a read-only table/view.-->
+  <EntityType Name="empdata">
+    <Key>
+      <PropertyRef Name="Id" />
+    </Key>
+    <Property Name="Id" Type="int" StoreGeneratedPattern="Identity" Nullable="false" />
+    <Property Name="Ename" Type="varchar" MaxLength="20" />
+    <Property Name="Age" Type="int" />
+    <Property Name="City" Type="varchar" MaxLength="20" />
+  </EntityType>
+  <EntityType Name="employee">
+    <Key>
+      <PropertyRef Name="empid" />
+    </Key>
+    <Property Name="empid" Type="int" Nullable="false" />
+    <Property Name="empname" Type="varchar" MaxLength="20" />
+    <Property Name="gender" Type="varchar" MaxLength="7" />
+    <Property Name="deptid" Type="int" />
+    <Property Name="salary" Type="int" />
+  </EntityType>
+  <!--Errors Found During Generation:
+warning 6013: The table/view 'InfiniteDB.dbo.NullFucnCheck' does not have a primary key defined and no valid primary key could be inferred. This table/view has been excluded. To use the entity, you will need to review your schema, add the correct keys, and uncomment it.
+        <EntityType Name="NullFucnCheck">
+          <Property Name="serialNo" Type="int" />
+          <Property Name="name" Type="varchar" MaxLength="20" />
+          <Property Name="loc" Type="varchar" MaxLength="20" />
+          <Property Name="age" Type="int" />
+          <Property Name="occupation" Type="varchar" MaxLength="20" />
+        </EntityType>-->
+  <EntityType Name="products">
+    <Key>
+      <PropertyRef Name="productId" />
+    </Key>
+    <Property Name="productId" Type="int" Nullable="false" />
+    <Property Name="productname" Type="varchar" MaxLength="40" />
+    <Property Name="price" Type="int" />
+    <Property Name="Quantityavailable" Type="int" />
+  </EntityType>
+  <EntityType Name="ProductSales">
+    <Key>
+      <PropertyRef Name="ProductSalesId" />
+    </Key>
+    <Property Name="ProductSalesId" Type="int" Nullable="false" />
+    <Property Name="PrdId" Type="int" />
+    <Property Name="QuantitySold" Type="int" />
+  </EntityType>
+  <!--Errors Found During Generation:
+warning 6013: The table/view 'InfiniteDB.dbo.TestTable' does not have a primary key defined and no valid primary key could be inferred. This table/view has been excluded. To use the entity, you will need to review your schema, add the correct keys, and uncomment it.
+        <EntityType Name="TestTable">
+          <Property Name="TestId" Type="int" />
+          <Property Name="TestName" Type="varchar(max)" />
+          <Property Name="TestDate" Type="date" />
+        </EntityType>-->
+  <!--Errors Found During Generation:
+warning 6002: The table/view 'InfiniteDB.dbo.Utable1' does not have a primary key defined. The key has been inferred and the definition was created as a read-only table/view.-->
+  <EntityType Name="Utable1">
+    <Key>
+      <PropertyRef Name="uid" />
+    </Key>
+    <Property Name="uid" Type="int" StoreGeneratedPattern="Identity" Nullable="false" />
+    <Property Name="uname" Type="varchar" MaxLength="20" />
+    <Property Name="ugrade" Type="char" MaxLength="1" />
+    <Property Name="upercentage" Type="int" />
+  </EntityType>
+  <!--Errors Found During Generation:
+warning 6002: The table/view 'InfiniteDB.dbo.Utable2' does not have a primary key defined. The key has been inferred and the definition was created as a read-only table/view.-->
+  <EntityType Name="Utable2">
+    <Key>
+      <PropertyRef Name="uid" />
+    </Key>
+    <Property Name="uid" Type="int" StoreGeneratedPattern="Identity" Nullable="false" />
+    <Property Name="uname" Type="varchar" MaxLength="20" />
+    <Property Name="ugrade" Type="char" MaxLength="1" />
+    <Property Name="upercentage" Type="int" />
+  </EntityType>
+  <Association Name="fkprodid">
+    <End Role="products" Type="Self.products" Multiplicity="0..1" />
+    <End Role="ProductSales" Type="Self.ProductSales" Multiplicity="*" />
+    <ReferentialConstraint>
+      <Principal Role="products">
+        <PropertyRef Name="productId" />
+      </Principal>
+      <Dependent Role="ProductSales">
+        <PropertyRef Name="PrdId" />
+      </Dependent>
+    </ReferentialConstraint>
+  </Association>
+  <EntityContainer Name="InfiniteDBModelStoreContainer">
+    <EntitySet Name="Department" EntityType="Self.Department" Schema="dbo" store:Type="Tables" />
+    <EntitySet Name="employee" EntityType="Self.employee" Schema="dbo" store:Type="Tables" />
+    <EntitySet Name="products" EntityType="Self.products" Schema="dbo" store:Type="Tables" />
+    <EntitySet Name="ProductSales" EntityType="Self.ProductSales" Schema="dbo" store:Type="Tables" />
+    <EntitySet Name="empdata" EntityType="Self.empdata" store:Type="Tables" store:Schema="dbo">
+      <DefiningQuery>SELECT 
+    [empdata].[Id] AS [Id], 
+    [empdata].[Ename] AS [Ename], 
+    [empdata].[Age] AS [Age], 
+    [empdata].[City] AS [City]
+    FROM [dbo].[empdata] AS [empdata]</DefiningQuery>
+    </EntitySet>
+    <EntitySet Name="Utable1" EntityType="Self.Utable1" store:Type="Tables" store:Schema="dbo">
+      <DefiningQuery>SELECT 
+    [Utable1].[uid] AS [uid], 
+    [Utable1].[uname] AS [uname], 
+    [Utable1].[ugrade] AS [ugrade], 
+    [Utable1].[upercentage] AS [upercentage]
+    FROM [dbo].[Utable1] AS [Utable1]</DefiningQuery>
+    </EntitySet>
+    <EntitySet Name="Utable2" EntityType="Self.Utable2" store:Type="Tables" store:Schema="dbo">
+      <DefiningQuery>SELECT 
+    [Utable2].[uid] AS [uid], 
+    [Utable2].[uname] AS [uname], 
+    [Utable2].[ugrade] AS [ugrade], 
+    [Utable2].[upercentage] AS [upercentage]
+    FROM [dbo].[Utable2] AS [Utable2]</DefiningQuery>
+    </EntitySet>
+    <AssociationSet Name="fkprodid" Association="Self.fkprodid">
+      <End Role="products" EntitySet="products" />
+      <End Role="ProductSales" EntitySet="ProductSales" />
+    </AssociationSet>
+  </EntityContainer>
+</Schema>

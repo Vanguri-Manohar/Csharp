@@ -1,0 +1,216 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<edmx:Edmx Version="3.0" xmlns:edmx="http://schemas.microsoft.com/ado/2009/11/edmx">
+  <!-- EF Runtime content -->
+  <edmx:Runtime>
+    <!-- SSDL content -->
+    <edmx:StorageModels>
+    <Schema Namespace="InfiniteDBModel.Store" Provider="System.Data.SqlClient" ProviderManifestToken="2012" Alias="Self" xmlns:store="http://schemas.microsoft.com/ado/2007/12/edm/EntityStoreSchemaGenerator" xmlns:customannotation="http://schemas.microsoft.com/ado/2013/11/edm/customannotation" xmlns="http://schemas.microsoft.com/ado/2009/11/edm/ssdl">
+        <EntityType Name="Department">
+          <Key>
+            <PropertyRef Name="Depid" />
+          </Key>
+          <Property Name="Depid" Type="int" Nullable="false" />
+          <Property Name="DepName" Type="varchar" MaxLength="30" Nullable="false" />
+          <Property Name="DeptBudget" Type="float" />
+        </EntityType>
+        <!--Errors Found During Generation:
+warning 6002: The table/view 'InfiniteDB.dbo.empdata' does not have a primary key defined. The key has been inferred and the definition was created as a read-only table/view.-->
+        <EntityType Name="employee">
+          <Key>
+            <PropertyRef Name="empid" />
+          </Key>
+          <Property Name="empid" Type="int" Nullable="false" />
+          <Property Name="empname" Type="varchar" MaxLength="20" />
+          <Property Name="gender" Type="varchar" MaxLength="7" />
+          <Property Name="deptid" Type="int" />
+          <Property Name="salary" Type="int" />
+        </EntityType>
+        <EntityType Name="products">
+          <Key>
+            <PropertyRef Name="productId" />
+          </Key>
+          <Property Name="productId" Type="int" Nullable="false" />
+          <Property Name="productname" Type="varchar" MaxLength="40" />
+          <Property Name="price" Type="int" />
+          <Property Name="Quantityavailable" Type="int" />
+        </EntityType>
+        <EntityType Name="ProductSales">
+          <Key>
+            <PropertyRef Name="ProductSalesId" />
+          </Key>
+          <Property Name="ProductSalesId" Type="int" Nullable="false" />
+          <Property Name="PrdId" Type="int" />
+          <Property Name="QuantitySold" Type="int" />
+        </EntityType>
+        <Association Name="fkprodid">
+          <End Role="products" Type="Self.products" Multiplicity="0..1" />
+          <End Role="ProductSales" Type="Self.ProductSales" Multiplicity="*" />
+          <ReferentialConstraint>
+            <Principal Role="products">
+              <PropertyRef Name="productId" />
+            </Principal>
+            <Dependent Role="ProductSales">
+              <PropertyRef Name="PrdId" />
+            </Dependent>
+          </ReferentialConstraint>
+        </Association>
+        <Function Name="sp_getavgsal_empcount" Aggregate="false" BuiltIn="false" NiladicFunction="false" IsComposable="false" ParameterTypeSemantics="AllowImplicitConversion" Schema="dbo">
+          <Parameter Name="did" Type="int" Mode="In" />
+          <Parameter Name="avgsal" Type="float" Mode="InOut" />
+        </Function>
+        <Function Name="sp_Product_salesMade" Aggregate="false" BuiltIn="false" NiladicFunction="false" IsComposable="false" ParameterTypeSemantics="AllowImplicitConversion" Schema="dbo">
+          <Parameter Name="prdid" Type="int" Mode="In" />
+          <Parameter Name="qtyto_sell" Type="int" Mode="In" />
+        </Function>
+        <EntityContainer Name="InfiniteDBModelStoreContainer">
+          <EntitySet Name="Department" EntityType="Self.Department" Schema="dbo" store:Type="Tables" />
+          <EntitySet Name="employee" EntityType="Self.employee" Schema="dbo" store:Type="Tables" />
+          <EntitySet Name="products" EntityType="Self.products" Schema="dbo" store:Type="Tables" />
+          <EntitySet Name="ProductSales" EntityType="Self.ProductSales" Schema="dbo" store:Type="Tables" />
+          <AssociationSet Name="fkprodid" Association="Self.fkprodid">
+            <End Role="products" EntitySet="products" />
+            <End Role="ProductSales" EntitySet="ProductSales" />
+          </AssociationSet>
+        </EntityContainer>
+      </Schema></edmx:StorageModels>
+    <!-- CSDL content -->
+    <edmx:ConceptualModels>
+      <Schema Namespace="InfiniteDBModel" Alias="Self" annotation:UseStrongSpatialTypes="false" xmlns:annotation="http://schemas.microsoft.com/ado/2009/02/edm/annotation" xmlns:customannotation="http://schemas.microsoft.com/ado/2013/11/edm/customannotation" xmlns="http://schemas.microsoft.com/ado/2009/11/edm">
+        <EntityType Name="Department">
+          <Key>
+            <PropertyRef Name="Depid" />
+          </Key>
+          <Property Name="Depid" Type="Int32" Nullable="false" />
+          <Property Name="DepName" Type="String" MaxLength="30" FixedLength="false" Unicode="false" Nullable="false" />
+          <Property Name="DeptBudget" Type="Double" />
+        </EntityType>
+        <EntityType Name="product">
+          <Key>
+            <PropertyRef Name="productId" />
+          </Key>
+          <Property Name="productId" Type="Int32" Nullable="false" />
+          <Property Name="productname" Type="String" MaxLength="40" FixedLength="false" Unicode="false" />
+          <Property Name="price" Type="Int32" />
+          <Property Name="Quantityavailable" Type="Int32" />
+          <NavigationProperty Name="ProductSales" Relationship="Self.fkprodid" FromRole="products" ToRole="ProductSales" />
+        </EntityType>
+        <EntityType Name="ProductSale">
+          <Key>
+            <PropertyRef Name="ProductSalesId" />
+          </Key>
+          <Property Name="ProductSalesId" Type="Int32" Nullable="false" />
+          <Property Name="PrdId" Type="Int32" />
+          <Property Name="QuantitySold" Type="Int32" />
+          <NavigationProperty Name="product" Relationship="Self.fkprodid" FromRole="ProductSales" ToRole="products" />
+        </EntityType>
+        <Association Name="fkprodid">
+          <End Role="products" Type="Self.product" Multiplicity="0..1" />
+          <End Role="ProductSales" Type="Self.ProductSale" Multiplicity="*" />
+          <ReferentialConstraint>
+            <Principal Role="products">
+              <PropertyRef Name="productId" />
+            </Principal>
+            <Dependent Role="ProductSales">
+              <PropertyRef Name="PrdId" />
+            </Dependent>
+          </ReferentialConstraint>
+        </Association>
+        <EntityContainer Name="InfiniteDBEntities" annotation:LazyLoadingEnabled="true">
+          <EntitySet Name="Departments" EntityType="Self.Department" />
+          <EntitySet Name="products" EntityType="Self.product" />
+          <EntitySet Name="ProductSales" EntityType="Self.ProductSale" />
+          <AssociationSet Name="fkprodid" Association="Self.fkprodid">
+            <End Role="products" EntitySet="products" />
+            <End Role="ProductSales" EntitySet="ProductSales" />
+          </AssociationSet>
+          <EntitySet Name="employee1" EntityType="InfiniteDBModel.employee1" />
+          <FunctionImport Name="sp_getavgsal_empcount">
+            <Parameter Name="did" Mode="In" Type="Int32" />
+            <Parameter Name="avgsal" Mode="InOut" Type="Double" />
+          </FunctionImport>
+          <FunctionImport Name="sp_Product_salesMade">
+            <Parameter Name="prdid" Mode="In" Type="Int32" />
+            <Parameter Name="qtyto_sell" Mode="In" Type="Int32" />
+          </FunctionImport>
+        </EntityContainer>
+        <EntityType Name="employee1">
+          <Key>
+            <PropertyRef Name="empid" />
+          </Key>
+          <Property Name="empid" Type="Int32" Nullable="false" />
+          <Property Name="empname" Type="String" MaxLength="20" FixedLength="false" Unicode="false" />
+          <Property Name="gender" Type="String" MaxLength="7" FixedLength="false" Unicode="false" />
+          <Property Name="deptid" Type="Int32" />
+          <Property Name="salary" Type="Int32" />
+        </EntityType>
+      </Schema>
+    </edmx:ConceptualModels>
+    <!-- C-S mapping content -->
+    <edmx:Mappings>
+      <Mapping Space="C-S" xmlns="http://schemas.microsoft.com/ado/2009/11/mapping/cs">
+        <EntityContainerMapping StorageEntityContainer="InfiniteDBModelStoreContainer" CdmEntityContainer="InfiniteDBEntities">
+          <EntitySetMapping Name="Departments">
+            <EntityTypeMapping TypeName="InfiniteDBModel.Department">
+              <MappingFragment StoreEntitySet="Department">
+                <ScalarProperty Name="Depid" ColumnName="Depid" />
+                <ScalarProperty Name="DepName" ColumnName="DepName" />
+                <ScalarProperty Name="DeptBudget" ColumnName="DeptBudget" />
+              </MappingFragment>
+            </EntityTypeMapping>
+          </EntitySetMapping>
+          <EntitySetMapping Name="products">
+            <EntityTypeMapping TypeName="InfiniteDBModel.product">
+              <MappingFragment StoreEntitySet="products">
+                <ScalarProperty Name="productId" ColumnName="productId" />
+                <ScalarProperty Name="productname" ColumnName="productname" />
+                <ScalarProperty Name="price" ColumnName="price" />
+                <ScalarProperty Name="Quantityavailable" ColumnName="Quantityavailable" />
+              </MappingFragment>
+            </EntityTypeMapping>
+          </EntitySetMapping>
+          <EntitySetMapping Name="ProductSales">
+            <EntityTypeMapping TypeName="InfiniteDBModel.ProductSale">
+              <MappingFragment StoreEntitySet="ProductSales">
+                <ScalarProperty Name="ProductSalesId" ColumnName="ProductSalesId" />
+                <ScalarProperty Name="PrdId" ColumnName="PrdId" />
+                <ScalarProperty Name="QuantitySold" ColumnName="QuantitySold" />
+              </MappingFragment>
+            </EntityTypeMapping>
+          </EntitySetMapping>
+          <EntitySetMapping Name="employee1">
+            <EntityTypeMapping TypeName="InfiniteDBModel.employee1">
+              <MappingFragment StoreEntitySet="employee">
+                <ScalarProperty Name="salary" ColumnName="salary" />
+                <ScalarProperty Name="deptid" ColumnName="deptid" />
+                <ScalarProperty Name="gender" ColumnName="gender" />
+                <ScalarProperty Name="empname" ColumnName="empname" />
+                <ScalarProperty Name="empid" ColumnName="empid" />
+              </MappingFragment>
+            </EntityTypeMapping>
+          </EntitySetMapping>
+          <FunctionImportMapping FunctionImportName="sp_getavgsal_empcount" FunctionName="InfiniteDBModel.Store.sp_getavgsal_empcount" />
+          <FunctionImportMapping FunctionImportName="sp_Product_salesMade" FunctionName="InfiniteDBModel.Store.sp_Product_salesMade" />
+        </EntityContainerMapping>
+      </Mapping>
+    </edmx:Mappings>
+  </edmx:Runtime>
+  <!-- EF Designer content (DO NOT EDIT MANUALLY BELOW HERE) -->
+  <Designer xmlns="http://schemas.microsoft.com/ado/2009/11/edmx">
+    <Connection>
+      <DesignerInfoPropertySet>
+        <DesignerProperty Name="MetadataArtifactProcessing" Value="EmbedInOutputAssembly" />
+      </DesignerInfoPropertySet>
+    </Connection>
+    <Options>
+      <DesignerInfoPropertySet>
+        <DesignerProperty Name="ValidateOnBuild" Value="true" />
+        <DesignerProperty Name="EnablePluralization" Value="true" />
+        <DesignerProperty Name="IncludeForeignKeysInModel" Value="true" />
+        <DesignerProperty Name="UseLegacyProvider" Value="false" />
+        <DesignerProperty Name="CodeGenerationStrategy" Value="None" />
+      </DesignerInfoPropertySet>
+    </Options>
+    <!-- Diagram content (shape and connector positions) -->
+    <Diagrams></Diagrams>
+  </Designer>
+</edmx:Edmx>

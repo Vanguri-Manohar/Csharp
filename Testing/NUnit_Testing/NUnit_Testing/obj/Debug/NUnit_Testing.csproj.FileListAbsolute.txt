@@ -1,0 +1,6 @@
+C:\Users\saisatyam\Desktop\Csharp\Testing\NUnit_Testing\NUnit_Testing\bin\Debug\NUnit_Testing.dll
+C:\Users\saisatyam\Desktop\Csharp\Testing\NUnit_Testing\NUnit_Testing\bin\Debug\NUnit_Testing.pdb
+C:\Users\saisatyam\Desktop\Csharp\Testing\NUnit_Testing\NUnit_Testing\obj\Debug\NUnit_Testing.csproj.AssemblyReference.cache
+C:\Users\saisatyam\Desktop\Csharp\Testing\NUnit_Testing\NUnit_Testing\obj\Debug\NUnit_Testing.csproj.CoreCompileInputs.cache
+C:\Users\saisatyam\Desktop\Csharp\Testing\NUnit_Testing\NUnit_Testing\obj\Debug\NUnit_Testing.dll
+C:\Users\saisatyam\Desktop\Csharp\Testing\NUnit_Testing\NUnit_Testing\obj\Debug\NUnit_Testing.pdb

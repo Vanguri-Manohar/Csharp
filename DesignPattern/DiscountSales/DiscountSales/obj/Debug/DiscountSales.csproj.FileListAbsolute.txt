@@ -1,0 +1,7 @@
+C:\Users\saisatyam\Desktop\Csharp\DesignPattern\DiscountSales\DiscountSales\bin\Debug\DiscountSales.exe.config
+C:\Users\saisatyam\Desktop\Csharp\DesignPattern\DiscountSales\DiscountSales\bin\Debug\DiscountSales.exe
+C:\Users\saisatyam\Desktop\Csharp\DesignPattern\DiscountSales\DiscountSales\bin\Debug\DiscountSales.pdb
+C:\Users\saisatyam\Desktop\Csharp\DesignPattern\DiscountSales\DiscountSales\obj\Debug\DiscountSales.csproj.AssemblyReference.cache
+C:\Users\saisatyam\Desktop\Csharp\DesignPattern\DiscountSales\DiscountSales\obj\Debug\DiscountSales.csproj.CoreCompileInputs.cache
+C:\Users\saisatyam\Desktop\Csharp\DesignPattern\DiscountSales\DiscountSales\obj\Debug\DiscountSales.exe
+C:\Users\saisatyam\Desktop\Csharp\DesignPattern\DiscountSales\DiscountSales\obj\Debug\DiscountSales.pdb

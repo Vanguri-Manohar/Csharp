@@ -1,0 +1,11 @@
+C:\Users\saisatyam\Desktop\Csharp\Day8\WFP_Demo1\WFP_Demo1\bin\Debug\WFP_Demo1.exe.config
+C:\Users\saisatyam\Desktop\Csharp\Day8\WFP_Demo1\WFP_Demo1\bin\Debug\WFP_Demo1.exe
+C:\Users\saisatyam\Desktop\Csharp\Day8\WFP_Demo1\WFP_Demo1\bin\Debug\WFP_Demo1.pdb
+C:\Users\saisatyam\Desktop\Csharp\Day8\WFP_Demo1\WFP_Demo1\obj\Debug\WFP_Demo1.csproj.AssemblyReference.cache
+C:\Users\saisatyam\Desktop\Csharp\Day8\WFP_Demo1\WFP_Demo1\obj\Debug\WFP_Demo1.Form1.resources
+C:\Users\saisatyam\Desktop\Csharp\Day8\WFP_Demo1\WFP_Demo1\obj\Debug\WFP_Demo1.Form2.resources
+C:\Users\saisatyam\Desktop\Csharp\Day8\WFP_Demo1\WFP_Demo1\obj\Debug\WFP_Demo1.Properties.Resources.resources
+C:\Users\saisatyam\Desktop\Csharp\Day8\WFP_Demo1\WFP_Demo1\obj\Debug\WFP_Demo1.csproj.GenerateResource.cache
+C:\Users\saisatyam\Desktop\Csharp\Day8\WFP_Demo1\WFP_Demo1\obj\Debug\WFP_Demo1.csproj.CoreCompileInputs.cache
+C:\Users\saisatyam\Desktop\Csharp\Day8\WFP_Demo1\WFP_Demo1\obj\Debug\WFP_Demo1.exe
+C:\Users\saisatyam\Desktop\Csharp\Day8\WFP_Demo1\WFP_Demo1\obj\Debug\WFP_Demo1.pdb

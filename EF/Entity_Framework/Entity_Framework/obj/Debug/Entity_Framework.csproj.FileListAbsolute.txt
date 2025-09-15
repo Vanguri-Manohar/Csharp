@@ -1,0 +1,11 @@
+C:\Users\saisatyam\Desktop\Csharp\EF\Entity_Framework\Entity_Framework\bin\Debug\Entity_Framework.exe.config
+C:\Users\saisatyam\Desktop\Csharp\EF\Entity_Framework\Entity_Framework\bin\Debug\Entity_Framework.exe
+C:\Users\saisatyam\Desktop\Csharp\EF\Entity_Framework\Entity_Framework\bin\Debug\Entity_Framework.pdb
+C:\Users\saisatyam\Desktop\Csharp\EF\Entity_Framework\Entity_Framework\bin\Debug\EntityFramework.dll
+C:\Users\saisatyam\Desktop\Csharp\EF\Entity_Framework\Entity_Framework\bin\Debug\EntityFramework.SqlServer.dll
+C:\Users\saisatyam\Desktop\Csharp\EF\Entity_Framework\Entity_Framework\bin\Debug\EntityFramework.xml
+C:\Users\saisatyam\Desktop\Csharp\EF\Entity_Framework\Entity_Framework\bin\Debug\EntityFramework.SqlServer.xml
+C:\Users\saisatyam\Desktop\Csharp\EF\Entity_Framework\Entity_Framework\obj\Debug\Entity_Framework.csproj.CoreCompileInputs.cache
+C:\Users\saisatyam\Desktop\Csharp\EF\Entity_Framework\Entity_Framework\obj\Debug\Entity_Framework.csproj.CopyComplete
+C:\Users\saisatyam\Desktop\Csharp\EF\Entity_Framework\Entity_Framework\obj\Debug\Entity_Framework.exe
+C:\Users\saisatyam\Desktop\Csharp\EF\Entity_Framework\Entity_Framework\obj\Debug\Entity_Framework.pdb

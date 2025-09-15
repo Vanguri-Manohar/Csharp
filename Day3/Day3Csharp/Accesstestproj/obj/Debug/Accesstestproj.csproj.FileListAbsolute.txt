@@ -1,0 +1,11 @@
+C:\Users\saisatyam\Desktop\Csharp\Day3\Day3Csharp\Accesstestproj\bin\Debug\Accesstestproj.exe.config
+C:\Users\saisatyam\Desktop\Csharp\Day3\Day3Csharp\Accesstestproj\bin\Debug\Accesstestproj.exe
+C:\Users\saisatyam\Desktop\Csharp\Day3\Day3Csharp\Accesstestproj\bin\Debug\Accesstestproj.pdb
+C:\Users\saisatyam\Desktop\Csharp\Day3\Day3Csharp\Accesstestproj\bin\Debug\Day3Csharp.exe
+C:\Users\saisatyam\Desktop\Csharp\Day3\Day3Csharp\Accesstestproj\bin\Debug\Day3Csharp.pdb
+C:\Users\saisatyam\Desktop\Csharp\Day3\Day3Csharp\Accesstestproj\bin\Debug\Day3Csharp.exe.config
+C:\Users\saisatyam\Desktop\Csharp\Day3\Day3Csharp\Accesstestproj\obj\Debug\Accesstestproj.csproj.AssemblyReference.cache
+C:\Users\saisatyam\Desktop\Csharp\Day3\Day3Csharp\Accesstestproj\obj\Debug\Accesstestproj.csproj.CoreCompileInputs.cache
+C:\Users\saisatyam\Desktop\Csharp\Day3\Day3Csharp\Accesstestproj\obj\Debug\Accesstestproj.csproj.CopyComplete
+C:\Users\saisatyam\Desktop\Csharp\Day3\Day3Csharp\Accesstestproj\obj\Debug\Accesstestproj.exe
+C:\Users\saisatyam\Desktop\Csharp\Day3\Day3Csharp\Accesstestproj\obj\Debug\Accesstestproj.pdb

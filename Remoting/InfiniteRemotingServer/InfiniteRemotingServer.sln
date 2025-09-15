@@ -1,0 +1,31 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 16
+VisualStudioVersion = 16.0.36128.20
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "InfiniteRemotingServer", "InfiniteRemotingServer\InfiniteRemotingServer.csproj", "{C9A99F4A-9602-4164-A7BC-B4E16031B870}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "InfiniteServicesHost", "InfiniteServicesHost\InfiniteServicesHost.csproj", "{8CBB7CB9-C3CC-4444-BAD6-0192F9926B31}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{C9A99F4A-9602-4164-A7BC-B4E16031B870}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{C9A99F4A-9602-4164-A7BC-B4E16031B870}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{C9A99F4A-9602-4164-A7BC-B4E16031B870}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{C9A99F4A-9602-4164-A7BC-B4E16031B870}.Release|Any CPU.Build.0 = Release|Any CPU
+		{8CBB7CB9-C3CC-4444-BAD6-0192F9926B31}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{8CBB7CB9-C3CC-4444-BAD6-0192F9926B31}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{8CBB7CB9-C3CC-4444-BAD6-0192F9926B31}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{8CBB7CB9-C3CC-4444-BAD6-0192F9926B31}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {14A11A8F-099D-4C43-B839-83240D532EA0}
+	EndGlobalSection
+EndGlobal

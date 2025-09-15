@@ -1,0 +1,7 @@
+C:\Users\saisatyam\Desktop\Csharp\ADO\DisconnectedADO\ConnectionPooling_Transaction\ConnectionPooling_Transaction\bin\Debug\ConnectionPooling_Transaction.exe.config
+C:\Users\saisatyam\Desktop\Csharp\ADO\DisconnectedADO\ConnectionPooling_Transaction\ConnectionPooling_Transaction\bin\Debug\ConnectionPooling_Transaction.exe
+C:\Users\saisatyam\Desktop\Csharp\ADO\DisconnectedADO\ConnectionPooling_Transaction\ConnectionPooling_Transaction\bin\Debug\ConnectionPooling_Transaction.pdb
+C:\Users\saisatyam\Desktop\Csharp\ADO\DisconnectedADO\ConnectionPooling_Transaction\ConnectionPooling_Transaction\obj\Debug\ConnectionPooling_Transaction.csproj.AssemblyReference.cache
+C:\Users\saisatyam\Desktop\Csharp\ADO\DisconnectedADO\ConnectionPooling_Transaction\ConnectionPooling_Transaction\obj\Debug\ConnectionPooling_Transaction.csproj.CoreCompileInputs.cache
+C:\Users\saisatyam\Desktop\Csharp\ADO\DisconnectedADO\ConnectionPooling_Transaction\ConnectionPooling_Transaction\obj\Debug\ConnectionPooling_Transaction.exe
+C:\Users\saisatyam\Desktop\Csharp\ADO\DisconnectedADO\ConnectionPooling_Transaction\ConnectionPooling_Transaction\obj\Debug\ConnectionPooling_Transaction.pdb

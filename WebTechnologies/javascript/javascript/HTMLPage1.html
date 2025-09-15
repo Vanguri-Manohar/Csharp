@@ -1,0 +1,62 @@
+﻿<!DOCTYPE html>
+
+<html lang="en" xmlns="http://www.w3.org/1999/xhtml">
+<head>
+    <meta charset="utf-8" />
+    <title></title>
+</head>
+<body>
+    Check the console
+    <!--<script>
+            function change() {
+            var param = document.getElementsByTagName("p");
+            document.getElementById('demo').innerHTML = param[0].innerHTML;
+            alert("Values Changed");
+            console.log("Values changed");
+            }
+    </script>-->
+
+    <!--<div id="results">Hello DiV</div>
+    <script>
+        document.getElementById('results').innerHTML = '<p><font color="blue" size="30px";>Hello New DIV</font></p>';
+    </script>-->
+    <!--<h1>By Tagnames and Arrays</h1>
+    <p id="demo">This is to show JS Fucntionality</p>
+    <p>It is a Para </p>
+    <h2>Head 2</h2>
+    <p>Para 3</p>
+    <button onclick="change()">clicke here for change of values</button>--><!---->
+    enter input1: <input id="n1" type="number" />
+    enter input2: <input id="n2" type="number" />
+    <p id="result"></p>
+
+    <script>
+        function mul() {
+            var n1 = document.getElementById("n1").value;
+            var n2 = document.getElementById("n2").value;
+            var result = document.getElementById("result");
+            var res = "";
+            for (var i = n1; i < n2; i++) {
+                if (i % 2 == 0) {
+                    res += i + "Is Even <br>";
+                }
+                else {
+                    res += i + "Is Odd  <br>";
+                }
+            }
+            result.innerHTML = res;
+
+
+            
+           
+        }
+
+    </script>
+
+    <button onclick="mul()"> Divide</button>
+
+
+
+
+</body>
+</html>

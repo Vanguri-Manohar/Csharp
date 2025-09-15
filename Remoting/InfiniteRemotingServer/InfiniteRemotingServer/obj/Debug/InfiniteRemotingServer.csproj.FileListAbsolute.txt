@@ -1,0 +1,6 @@
+C:\Users\saisatyam\Desktop\Csharp\Remoting\InfiniteRemotingServer\InfiniteRemotingServer\bin\Debug\InfiniteRemotingServer.dll
+C:\Users\saisatyam\Desktop\Csharp\Remoting\InfiniteRemotingServer\InfiniteRemotingServer\bin\Debug\InfiniteRemotingServer.pdb
+C:\Users\saisatyam\Desktop\Csharp\Remoting\InfiniteRemotingServer\InfiniteRemotingServer\obj\Debug\InfiniteRemotingServer.csproj.AssemblyReference.cache
+C:\Users\saisatyam\Desktop\Csharp\Remoting\InfiniteRemotingServer\InfiniteRemotingServer\obj\Debug\InfiniteRemotingServer.csproj.CoreCompileInputs.cache
+C:\Users\saisatyam\Desktop\Csharp\Remoting\InfiniteRemotingServer\InfiniteRemotingServer\obj\Debug\InfiniteRemotingServer.dll
+C:\Users\saisatyam\Desktop\Csharp\Remoting\InfiniteRemotingServer\InfiniteRemotingServer\obj\Debug\InfiniteRemotingServer.pdb

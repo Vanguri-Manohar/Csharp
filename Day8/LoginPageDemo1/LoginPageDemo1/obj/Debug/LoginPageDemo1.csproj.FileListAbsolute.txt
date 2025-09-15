@@ -1,0 +1,11 @@
+C:\Users\saisatyam\Desktop\Csharp\Day8\LoginPageDemo1\LoginPageDemo1\bin\Debug\LoginPageDemo1.exe.config
+C:\Users\saisatyam\Desktop\Csharp\Day8\LoginPageDemo1\LoginPageDemo1\bin\Debug\LoginPageDemo1.exe
+C:\Users\saisatyam\Desktop\Csharp\Day8\LoginPageDemo1\LoginPageDemo1\bin\Debug\LoginPageDemo1.pdb
+C:\Users\saisatyam\Desktop\Csharp\Day8\LoginPageDemo1\LoginPageDemo1\obj\Debug\LoginPageDemo1.csproj.AssemblyReference.cache
+C:\Users\saisatyam\Desktop\Csharp\Day8\LoginPageDemo1\LoginPageDemo1\obj\Debug\LoginPageDemo1.Form1.resources
+C:\Users\saisatyam\Desktop\Csharp\Day8\LoginPageDemo1\LoginPageDemo1\obj\Debug\LoginPageDemo1.Form2.resources
+C:\Users\saisatyam\Desktop\Csharp\Day8\LoginPageDemo1\LoginPageDemo1\obj\Debug\LoginPageDemo1.Properties.Resources.resources
+C:\Users\saisatyam\Desktop\Csharp\Day8\LoginPageDemo1\LoginPageDemo1\obj\Debug\LoginPageDemo1.csproj.GenerateResource.cache
+C:\Users\saisatyam\Desktop\Csharp\Day8\LoginPageDemo1\LoginPageDemo1\obj\Debug\LoginPageDemo1.csproj.CoreCompileInputs.cache
+C:\Users\saisatyam\Desktop\Csharp\Day8\LoginPageDemo1\LoginPageDemo1\obj\Debug\LoginPageDemo1.exe
+C:\Users\saisatyam\Desktop\Csharp\Day8\LoginPageDemo1\LoginPageDemo1\obj\Debug\LoginPageDemo1.pdb

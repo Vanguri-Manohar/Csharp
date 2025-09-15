@@ -1,0 +1,10 @@
+C:\Users\saisatyam\Desktop\Csharp\Day8\StudentMarkEntryApp\StudentMarkEntryApp\bin\Debug\StudentMarkEntryApp.exe.config
+C:\Users\saisatyam\Desktop\Csharp\Day8\StudentMarkEntryApp\StudentMarkEntryApp\bin\Debug\StudentMarkEntryApp.exe
+C:\Users\saisatyam\Desktop\Csharp\Day8\StudentMarkEntryApp\StudentMarkEntryApp\bin\Debug\StudentMarkEntryApp.pdb
+C:\Users\saisatyam\Desktop\Csharp\Day8\StudentMarkEntryApp\StudentMarkEntryApp\obj\Debug\StudentMarkEntryApp.Form1.resources
+C:\Users\saisatyam\Desktop\Csharp\Day8\StudentMarkEntryApp\StudentMarkEntryApp\obj\Debug\StudentMarkEntryApp.Form2.resources
+C:\Users\saisatyam\Desktop\Csharp\Day8\StudentMarkEntryApp\StudentMarkEntryApp\obj\Debug\StudentMarkEntryApp.Properties.Resources.resources
+C:\Users\saisatyam\Desktop\Csharp\Day8\StudentMarkEntryApp\StudentMarkEntryApp\obj\Debug\StudentMarkEntryApp.csproj.GenerateResource.cache
+C:\Users\saisatyam\Desktop\Csharp\Day8\StudentMarkEntryApp\StudentMarkEntryApp\obj\Debug\StudentMarkEntryApp.csproj.CoreCompileInputs.cache
+C:\Users\saisatyam\Desktop\Csharp\Day8\StudentMarkEntryApp\StudentMarkEntryApp\obj\Debug\StudentMarkEntryApp.exe
+C:\Users\saisatyam\Desktop\Csharp\Day8\StudentMarkEntryApp\StudentMarkEntryApp\obj\Debug\StudentMarkEntryApp.pdb

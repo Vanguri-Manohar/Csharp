@@ -1,0 +1,6 @@
+C:\Users\saisatyam\Desktop\Csharp\Day11\Day11CSharp\LibraryClass\bin\Debug\LibraryClass.dll
+C:\Users\saisatyam\Desktop\Csharp\Day11\Day11CSharp\LibraryClass\bin\Debug\LibraryClass.pdb
+C:\Users\saisatyam\Desktop\Csharp\Day11\Day11CSharp\LibraryClass\obj\Debug\LibraryClass.csproj.AssemblyReference.cache
+C:\Users\saisatyam\Desktop\Csharp\Day11\Day11CSharp\LibraryClass\obj\Debug\LibraryClass.csproj.CoreCompileInputs.cache
+C:\Users\saisatyam\Desktop\Csharp\Day11\Day11CSharp\LibraryClass\obj\Debug\LibraryClass.dll
+C:\Users\saisatyam\Desktop\Csharp\Day11\Day11CSharp\LibraryClass\obj\Debug\LibraryClass.pdb

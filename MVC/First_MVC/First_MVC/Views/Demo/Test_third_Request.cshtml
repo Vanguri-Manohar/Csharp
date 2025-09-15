@@ -1,0 +1,11 @@
+﻿
+@{
+    ViewBag.Title = "Test_third_Request";
+}
+
+<h2>Test_third_Request</h2>
+
+@foreach(var x in TempData["stores"] as List<string>)
+            {
+                <p>@x</p>
+            }

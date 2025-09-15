@@ -1,0 +1,30 @@
+﻿@model ViewModels_prj.Models.Employee_Address
+@{
+    ViewBag.Title = Model.PageTitle;
+}
+
+<html>
+<head>
+  @*  <title> @Model.PageTitle</title>*@
+</head>
+<body>
+    <h1> @Model.PageTitle</h1>
+
+    <div>
+        Employement Data
+
+        Employee Number : @Model.employee.EID;
+        Employee Name: @Model.employee.EName;
+        Employee Salary :@Model.employee.Salary;
+    </div>
+    <hr />
+    <div>
+        Address Details
+
+        Door No: @Model.address.DoorNo;
+        Street : @Model.address.Street;
+        City :@Model.address.City;
+    </div>
+</body>
+</html>
+

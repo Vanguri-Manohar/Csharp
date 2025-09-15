@@ -1,0 +1,7 @@
+C:\Users\saisatyam\Desktop\Csharp\Day6\Day6Csharp\Day6Csharp\bin\Debug\Day6Csharp.exe.config
+C:\Users\saisatyam\Desktop\Csharp\Day6\Day6Csharp\Day6Csharp\bin\Debug\Day6Csharp.exe
+C:\Users\saisatyam\Desktop\Csharp\Day6\Day6Csharp\Day6Csharp\bin\Debug\Day6Csharp.pdb
+C:\Users\saisatyam\Desktop\Csharp\Day6\Day6Csharp\Day6Csharp\obj\Debug\Day6Csharp.csproj.AssemblyReference.cache
+C:\Users\saisatyam\Desktop\Csharp\Day6\Day6Csharp\Day6Csharp\obj\Debug\Day6Csharp.csproj.CoreCompileInputs.cache
+C:\Users\saisatyam\Desktop\Csharp\Day6\Day6Csharp\Day6Csharp\obj\Debug\Day6Csharp.exe
+C:\Users\saisatyam\Desktop\Csharp\Day6\Day6Csharp\Day6Csharp\obj\Debug\Day6Csharp.pdb

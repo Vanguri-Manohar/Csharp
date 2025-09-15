@@ -1,0 +1,7 @@
+C:\Users\saisatyam\Desktop\Csharp\ADO\DisconnectedADO\Building_Datasets\Building_Datasets\bin\Debug\Building_Datasets.exe.config
+C:\Users\saisatyam\Desktop\Csharp\ADO\DisconnectedADO\Building_Datasets\Building_Datasets\bin\Debug\Building_Datasets.exe
+C:\Users\saisatyam\Desktop\Csharp\ADO\DisconnectedADO\Building_Datasets\Building_Datasets\bin\Debug\Building_Datasets.pdb
+C:\Users\saisatyam\Desktop\Csharp\ADO\DisconnectedADO\Building_Datasets\Building_Datasets\obj\Debug\Building_Datasets.csproj.AssemblyReference.cache
+C:\Users\saisatyam\Desktop\Csharp\ADO\DisconnectedADO\Building_Datasets\Building_Datasets\obj\Debug\Building_Datasets.csproj.CoreCompileInputs.cache
+C:\Users\saisatyam\Desktop\Csharp\ADO\DisconnectedADO\Building_Datasets\Building_Datasets\obj\Debug\Building_Datasets.exe
+C:\Users\saisatyam\Desktop\Csharp\ADO\DisconnectedADO\Building_Datasets\Building_Datasets\obj\Debug\Building_Datasets.pdb
